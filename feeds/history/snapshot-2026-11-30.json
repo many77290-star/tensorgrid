@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-30",
+  "tao_usd": 186.33,
+  "tao_30d": -22.2522,
+  "count": 114,
+  "median_30d": -32.9219,
+  "beat_tao_count": 21,
+  "top5_mcap": [
+    {
+      "symbol": "sn51",
+      "market_cap_usd": 112767187.0
+    },
+    {
+      "symbol": "sn64",
+      "market_cap_usd": 72892829.0
+    },
+    {
+      "symbol": "sn4",
+      "market_cap_usd": 59680306.0
+    },
+    {
+      "symbol": "vanta",
+      "market_cap_usd": 41080735.0
+    },
+    {
+      "symbol": "sn120",
+      "market_cap_usd": 33240966.0
+    }
+  ]
+}
