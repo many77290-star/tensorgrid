@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-14",
+  "tao_usd": 149.77,
+  "tao_30d": -28.9073,
+  "count": 114,
+  "median_30d": -38.4927,
+  "beat_tao_count": 17,
+  "top5_mcap": [
+    {
+      "symbol": "sn51",
+      "market_cap_usd": 81752554.0
+    },
+    {
+      "symbol": "sn64",
+      "market_cap_usd": 56670767.0
+    },
+    {
+      "symbol": "sn4",
+      "market_cap_usd": 47571189.0
+    },
+    {
+      "symbol": "sn8",
+      "market_cap_usd": 32321603.0
+    },
+    {
+      "symbol": "sn53",
+      "market_cap_usd": 28795595.0
+    }
+  ]
+}
