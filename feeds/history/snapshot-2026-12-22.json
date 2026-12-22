@@ -1,30 +1,30 @@
 {
   "date": "2026-12-22",
-  "tao_usd": 166.26,
-  "tao_30d": -11.1669,
+  "tao_usd": 163.7,
+  "tao_30d": -14.2773,
   "count": 113,
-  "median_30d": -27.2884,
+  "median_30d": -30.4857,
   "beat_tao_count": 19,
   "top5_mcap": [
     {
       "symbol": "sn51",
-      "market_cap_usd": 86944721.0
+      "market_cap_usd": 87320090.0
     },
     {
       "symbol": "sn64",
-      "market_cap_usd": 61227875.0
+      "market_cap_usd": 60779901.0
     },
     {
       "symbol": "sn4",
-      "market_cap_usd": 50678938.0
+      "market_cap_usd": 49049864.0
     },
     {
       "symbol": "vanta",
-      "market_cap_usd": 37292481.0
+      "market_cap_usd": 37127457.0
     },
     {
       "symbol": "sn120",
-      "market_cap_usd": 32994643.0
+      "market_cap_usd": 32791782.0
     }
   ]
 }
